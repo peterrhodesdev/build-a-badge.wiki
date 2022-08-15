@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Marketplace","message":"Build-A-Badge","color":"blue"}
+{"schemaVersion":1,"label":"Marketplace","message":"Build-A-Badge","namedLogo":"GitHub","color":"blue"}

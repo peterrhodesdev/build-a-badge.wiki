@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"downloads last week","message":"15,448,616","namedLogo":"npm"}
+{"schemaVersion":1,"label":"downloads last week","message":"15,486,671","namedLogo":"npm","color":"cc3534"}

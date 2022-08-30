@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"latest release","message":"v1.2.3","namedLogo":"git","color":"f1502f"}
+{"schemaVersion":1,"label":"latest release","message":"v1.3.0","namedLogo":"git","color":"f1502f"}

@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"open issues","message":"0","namedLogo":"github","color":"4078c0"}
+{"schemaVersion":1,"label":"open issues","message":"null","namedLogo":"github","color":"4078c0"}

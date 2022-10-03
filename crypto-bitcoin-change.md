@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"24hr change","message":"-0.54%","namedLogo":"bitcoin","color":"red"}
+{"schemaVersion":1,"label":"24hr change","message":"-0.59%","namedLogo":"bitcoin","color":"red"}

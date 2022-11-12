@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"current price","message":"$17,301.74","namedLogo":"bitcoin","color":"f2a900"}
+{"schemaVersion":1,"label":"current price","message":"$16,855.65","namedLogo":"bitcoin","color":"f2a900"}

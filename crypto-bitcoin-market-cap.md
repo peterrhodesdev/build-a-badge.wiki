@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"market cap","message":"$323,333,901,616.00","namedLogo":"bitcoin","color":"f2a900"}
+{"schemaVersion":1,"label":"market cap","message":"$320,974,566,220.00","namedLogo":"bitcoin","color":"f2a900"}

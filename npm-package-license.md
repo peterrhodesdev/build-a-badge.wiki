@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"license","message":"MIT","namedLogo":"npm","color":"cc3534"}
+{"schemaVersion":1,"label":"license","message":"MIT","color":"cc3534","namedLogo":"npm"}

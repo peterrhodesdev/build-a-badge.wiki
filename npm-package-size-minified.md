@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"minified size","message":"6.5KB","namedLogo":"npm","color":"cc3534"}
+{"schemaVersion":1,"label":"minified size","message":"6.5KB","color":"cc3534","namedLogo":"npm"}
